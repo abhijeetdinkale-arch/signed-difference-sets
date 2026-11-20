@@ -1,0 +1,15 @@
+{
+  "source_url": "https://raw.githubusercontent.com/dmgordo/signed-difference-sets/main/sds.json",
+  "commit_sha": "0363d5b81eeab023ecb48e4a18facce0423ba45b",
+  "commit_date": "2026-11-12T18:21:39Z",
+  "commit_message": "Add files via upload\n\nFinal update to SDS dataset, code.",
+  "sds_json_sha256": "2d1cbcc49a9db9758592cf2966239d98d9f544aeef3e865cabb0b2a2e1d597ed",
+  "sds_json_bytes": 6120170,
+  "total_entries": 70543,
+  "status_counts": {
+    "Yes": 124,
+    "No": 48042,
+    "All": 52,
+    "Open": 22325
+  }
+}

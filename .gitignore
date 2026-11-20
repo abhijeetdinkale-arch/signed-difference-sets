@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+src/exhaust_v39
+src/sds_search
+*.o
