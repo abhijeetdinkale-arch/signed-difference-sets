@@ -1,0 +1,49 @@
+{
+  "total_entries": 70543,
+  "total_open_before": 22325,
+  "total_open_closed_by_theorems": 8450,
+  "remaining_open_after_theorems": 13875,
+  "fraction_closed_percent": 37.85,
+  "conflicts_with_yes_all": 0,
+  "individual_open_hits": {
+    "T1": 7739,
+    "T5": 305,
+    "T2": 190,
+    "T3": 544,
+    "T4": 538
+  },
+  "sequential_first_hit_open_counts": {
+    "T1": 7739,
+    "T5": 91,
+    "T3": 309,
+    "T4": 181,
+    "T2": 130
+  },
+  "retroactive_existing_no_hits": {
+    "T1": 6350,
+    "T2": 489,
+    "T5": 342,
+    "T3": 916,
+    "T4": 1
+  },
+  "v36_open_entries_in_db": [
+    {
+      "name": "SDS(36,29,4,[2,18])",
+      "certs": [
+        "T1_full(exp=18,M=5,factors=5^1)"
+      ]
+    },
+    {
+      "name": "SDS(36,29,4,[3,12])",
+      "certs": [
+        "T1_quot(d=6,q=18,h=2,M=5,factors=5^1)"
+      ]
+    },
+    {
+      "name": "SDS(36,29,4,[6,6])",
+      "certs": [
+        "T1_full(exp=6,M=5,factors=5^1)"
+      ]
+    }
+  ]
+}

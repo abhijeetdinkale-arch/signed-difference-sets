@@ -1,0 +1,74 @@
+[
+  {
+    "name": "SDS(15,7,3,[15])",
+    "v": 15, "k": 7, "lambda": 3,
+    "quotient_q": 5, "coset_h": 3,
+    "status": "Yes",
+    "canonical_quotients": 1,
+    "total_nodes": 8,
+    "full_candidates_checked": 2,
+    "elapsed_sec": 3.1958e-05,
+    "note": "",
+    "P": [2,4,9,10,11,13,14],
+    "N": []
+  },
+  {
+    "name": "SDS(15,8,2,[15])",
+    "v": 15, "k": 8, "lambda": 2,
+    "quotient_q": 5, "coset_h": 3,
+    "status": "No",
+    "canonical_quotients": 0,
+    "total_nodes": 0,
+    "full_candidates_checked": 0,
+    "elapsed_sec": 3.75e-07,
+    "note": "Z_3 quotient empty"
+  },
+  {
+    "name": "SDS(21,5,1,[21])",
+    "v": 21, "k": 5, "lambda": 1,
+    "quotient_q": 7, "coset_h": 3,
+    "status": "Yes",
+    "canonical_quotients": 2,
+    "total_nodes": 18,
+    "full_candidates_checked": 5,
+    "elapsed_sec": 0.000105459,
+    "note": "",
+    "P": [4,6,16,19,20],
+    "N": []
+  },
+  {
+    "name": "SDS(39,20,8,[39])",
+    "v": 39, "k": 20, "lambda": 8,
+    "quotient_q": 13, "coset_h": 3,
+    "status": "No",
+    "canonical_quotients": 4,
+    "total_nodes": 3280696,
+    "full_candidates_checked": 298368,
+    "elapsed_sec": 0.0888002,
+    "note": "Exhaustive search over all canonical Z_13 quotients & lifts"
+  },
+  {
+    "name": "SDS(39,17,4,[39])",
+    "v": 39, "k": 17, "lambda": 4,
+    "quotient_q": 13, "coset_h": 3,
+    "status": "No",
+    "canonical_quotients": 2,
+    "total_nodes": 3768032,
+    "full_candidates_checked": 376236,
+    "elapsed_sec": 0.08234,
+    "note": "Exhaustive search over all canonical Z_13 quotients & lifts"
+  },
+  {
+    "name": "SDS(39,30,3,[39])",
+    "v": 39, "k": 30, "lambda": 3,
+    "quotient_q": 13, "coset_h": 3,
+    "status": "Yes",
+    "canonical_quotients": 16,
+    "total_nodes": 117852,
+    "full_candidates_checked": 44809,
+    "elapsed_sec": 0.340713,
+    "note": "",
+    "P": [3,5,8,9,10,12,15,18,22,23,24,25,26,27,30,31,32,33,35,36,38],
+    "N": [0,2,6,11,14,17,20,21,29]
+  }
+]
